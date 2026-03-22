@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>智伴学堂</title>
+<style>
+body{margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#f8faff;font-family:sans-serif;color:#64748b;font-size:14px}
+</style>
+</head>
+<body>
+<div>正在跳转…</div>
+<script>
+try {
+  var user = JSON.parse(localStorage.getItem('zhibanUser') || '{}');
+  if (user.isLoggedIn) {
+    window.location.replace('主页.html');
+  } else {
+    window.location.replace('用户.html');
+  }
+} catch (e) {
+  window.location.replace('用户.html');
+}
+</script>
+</body>
+</html>
